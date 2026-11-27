@@ -73,7 +73,7 @@ class StudentManager
         }
     }
 
-    public void DeleStudent(int id)
+    public void DeleteStudent(int id)
     {
         var student = students.FirstOrDefault(s => s.Id == id);
 
@@ -140,7 +140,7 @@ class Program
         studentManager.ListStudents();
         
         Console.WriteLine("\n--- Delete Student---");
-        studentManager.DeleStudent(4);
+        studentManager.DeleteStudent(4);
         
         studentManager.ListStudents();
         
